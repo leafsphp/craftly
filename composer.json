@@ -24,9 +24,9 @@
         }
     },
     "minimum-stability": "dev",
-	"prefer-stable": true,
+    "prefer-stable": true,
     "require-dev": {
-        "leafs/alchemy": "*"
+        "leafs/alchemy": "^5.0"
     },
     "require": {
         "symfony/yaml": "*"
